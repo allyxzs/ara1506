@@ -1,0 +1,12 @@
+{
+  "monthlySalary": 3200,
+  "weeklyHours": 44,
+  "overtimeHoursMonth": 12,
+  "overtimePaid": 180,
+  "deductionsTotal": 640,
+  "monthsWorked": 14,
+  "vacationDaysTaken": 0,
+  "hasWrittenContract": true,
+  "payslipReceived": true,
+  "referenceDate": "2026-12-18"
+}
